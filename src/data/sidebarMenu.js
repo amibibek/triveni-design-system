@@ -7,14 +7,14 @@ export const sidebarMenu = [
     title: "Design Tokens & Color",
     path: "/design-tokens",
   },
-  // {
-  //   title: "Typography Guidelines",
-  //   path: "/typography",
-  // },
-  // {
-  //   title: "Layout, Grid & Spacing",
-  //   path: "/layout-spacing",
-  // },
+  {
+    title: "Typography Guidelines",
+    path: "/typography",
+  },
+  {
+    title: "Spacing",
+    path: "/spacing",
+  },
   {
     title: "Iconography & Visual Assets",
     path: "/iconography",

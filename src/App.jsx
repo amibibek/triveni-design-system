@@ -9,6 +9,8 @@ import DesignTokens from "./pages/DesignTokens";
 import Typography from "./pages/Typography";
 import Iconography from "./pages/Iconography";
 
+import Spacing from "./pages/Spacing";
+
 export default function App() {
   return (
     <BrowserRouter>
@@ -19,6 +21,7 @@ export default function App() {
           <Route path="/design-tokens" element={<DesignTokens />} />
           <Route path="/typography" element={<Typography />} />
           <Route path="/iconography" element={<Iconography />} />
+          <Route path="/spacing" element={<Spacing />} />
         </Route>
       </Routes>
     </BrowserRouter>
