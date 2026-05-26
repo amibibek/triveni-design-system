@@ -89,24 +89,180 @@ function TextTokenTable() {
   const dropdownRef = useRef(null);
 
   const tokenData = [
+    // TEXT TOKENS
+
+    // BLUE PALETTE
     {
-      name: "$text-primary",
-      roles: [
-        "Primary text;",
-        "Body copy;",
-        "Headers;",
-        "Hover text color for $text-secondary",
-      ],
+      name: "$pallet-blue-100",
+      roles: ["Primary buttons", "Primary actions", "Links"],
+      colorName: "Blue 100",
+      hex: "#1A6F91",
+      bgClass: "bg-pallet-blue-100",
+    },
+    {
+      name: "$pallet-blue-90",
+      roles: ["Button hover", "Active states"],
+      colorName: "Blue 90",
+      hex: "#2A7EA0",
+      bgClass: "bg-pallet-blue-90",
+    },
+    {
+      name: "$pallet-blue-80",
+      roles: ["Selected states", "Highlights"],
+      colorName: "Blue 80",
+      hex: "#3A8DAF",
+      bgClass: "bg-pallet-blue-80",
+    },
+    {
+      name: "$pallet-blue-70",
+      roles: ["Information surfaces", "Secondary accents"],
+      colorName: "Blue 70",
+      hex: "#4A9CBE",
+      bgClass: "bg-pallet-blue-70",
+    },
+    {
+      name: "$pallet-blue-60",
+      roles: ["Soft backgrounds", "Tags"],
+      colorName: "Blue 60",
+      hex: "#5AABCD",
+      bgClass: "bg-pallet-blue-60",
+    },
+    {
+      name: "$pallet-blue-50",
+      roles: ["Cards", "Section backgrounds"],
+      colorName: "Blue 50",
+      hex: "#6ABADC",
+      bgClass: "bg-pallet-blue-50",
+    },
+    {
+      name: "$pallet-blue-40",
+      roles: ["Subtle fills", "Hover surfaces"],
+      colorName: "Blue 40",
+      hex: "#7AC9EB",
+      bgClass: "bg-pallet-blue-40",
+    },
+    {
+      name: "$pallet-blue-30",
+      roles: ["Background tint", "Informational areas"],
+      colorName: "Blue 30",
+      hex: "#9AD7F1",
+      bgClass: "bg-pallet-blue-30",
+    },
+    {
+      name: "$pallet-blue-20",
+      roles: ["Soft UI backgrounds"],
+      colorName: "Blue 20",
+      hex: "#C2E9F7",
+      bgClass: "bg-pallet-blue-20",
+    },
+    {
+      name: "$pallet-blue-10",
+      roles: ["Page backgrounds", "Light sections"],
+      colorName: "Blue 10",
+      hex: "#EAF7FC",
+      bgClass: "bg-pallet-blue-10",
+    },
+
+    // GRAY PALETTE
+    {
+      name: "$pallet-gray-100",
+      roles: ["Primary text", "Headings"],
       colorName: "Gray 100",
       hex: "#161616",
       bgClass: "bg-pallet-gray-100",
     },
     {
-      name: "$text-secondary",
-      roles: ["Secondary text;", "Input labels"],
+      name: "$pallet-gray-90",
+      roles: ["Strong text", "Icons"],
+      colorName: "Gray 90",
+      hex: "#262626",
+      bgClass: "bg-pallet-gray-90",
+    },
+    {
+      name: "$pallet-gray-80",
+      roles: ["Navigation", "Sidebar text"],
+      colorName: "Gray 80",
+      hex: "#393939",
+      bgClass: "bg-pallet-gray-80",
+    },
+    {
+      name: "$pallet-gray-70",
+      roles: ["Secondary text", "Labels"],
       colorName: "Gray 70",
       hex: "#525252",
       bgClass: "bg-pallet-gray-70",
+    },
+    {
+      name: "$pallet-gray-60",
+      roles: ["Muted text", "Placeholder"],
+      colorName: "Gray 60",
+      hex: "#6F6F6F",
+      bgClass: "bg-pallet-gray-60",
+    },
+    {
+      name: "$pallet-gray-50",
+      roles: ["Borders", "Dividers"],
+      colorName: "Gray 50",
+      hex: "#8D8D8D",
+      bgClass: "bg-pallet-gray-50",
+    },
+    {
+      name: "$pallet-gray-40",
+      roles: ["Disabled borders", "Subtle icons"],
+      colorName: "Gray 40",
+      hex: "#A8A8A8",
+      bgClass: "bg-pallet-gray-40",
+    },
+    {
+      name: "$pallet-gray-30",
+      roles: ["Input borders", "Table lines"],
+      colorName: "Gray 30",
+      hex: "#C6C6C6",
+      bgClass: "bg-pallet-gray-30",
+    },
+    {
+      name: "$pallet-gray-20",
+      roles: ["Background borders", "Cards"],
+      colorName: "Gray 20",
+      hex: "#E0E0E0",
+      bgClass: "bg-pallet-gray-20",
+    },
+    {
+      name: "$pallet-gray-10",
+      roles: ["Page background", "Soft surfaces"],
+      colorName: "Gray 10",
+      hex: "#F4F4F4",
+      bgClass: "bg-pallet-gray-10",
+    },
+
+    // SUPPORT COLORS
+    {
+      name: "$pallet-red",
+      roles: ["Error states", "Danger actions"],
+      colorName: "Red",
+      hex: "#DA1E28",
+      bgClass: "bg-pallet-red",
+    },
+    {
+      name: "$pallet-orange",
+      roles: ["Warnings", "Pending states"],
+      colorName: "Orange",
+      hex: "#FF832B",
+      bgClass: "bg-pallet-orange",
+    },
+    {
+      name: "$pallet-yellow",
+      roles: ["Alerts", "Highlights"],
+      colorName: "Yellow",
+      hex: "#F1C21B",
+      bgClass: "bg-pallet-yellow",
+    },
+    {
+      name: "$pallet-green",
+      roles: ["Success states", "Confirmation"],
+      colorName: "Green",
+      hex: "#24A148",
+      bgClass: "bg-pallet-green",
     },
   ];
 

@@ -8,7 +8,7 @@ import BrandFoundation from "./pages/BrandFoundation";
 import DesignTokens from "./pages/DesignTokens";
 import Typography from "./pages/Typography";
 import Iconography from "./pages/Iconography";
-
+import Buttons from "./pages/Button";
 import Spacing from "./pages/Spacing";
 
 export default function App() {
@@ -22,6 +22,7 @@ export default function App() {
           <Route path="/typography" element={<Typography />} />
           <Route path="/iconography" element={<Iconography />} />
           <Route path="/spacing" element={<Spacing />} />
+          <Route path="/button" element={<Buttons />} />
         </Route>
       </Routes>
     </BrowserRouter>

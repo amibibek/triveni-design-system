@@ -19,6 +19,10 @@ export const sidebarMenu = [
     title: "Iconography & Visual Assets",
     path: "/iconography",
   },
+  {
+    title: "Button",
+    path: "/button",
+  },
   // {
   //   title: "UI Component Library",
   //   path: "/component-library",
